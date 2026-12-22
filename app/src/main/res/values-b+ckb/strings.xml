@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Kurdish Sorani (ckb) draft translation.
+  NOT RELEASE-READY: drafted by an AI and requires review by a fluent native
+  speaker before launch (plan Phase 11). The final launch language list is an
+  open product decision.
+-->
+<resources>
+    <string name="app_name">NovaVPN</string>
+
+    <string name="action_back">گەڕانەوە</string>
+    <string name="action_retry">دووبارە هەوڵدان</string>
+    <string name="action_dismiss">داخستن</string>
+    <string name="action_sign_in">چوونەژوورەوە</string>
+    <string name="action_sign_out">چوونەدەرەوە</string>
+    <string name="action_create_account">دروستکردنی هەژمار</string>
+    <string name="value_unavailable">بەردەست نییە</string>
+
+    <string name="state_loading">بارکردن…</string>
+    <string name="state_error_title">هەڵەیەک ڕوویدا</string>
+    <string name="offline_title">تۆ لە ئینتەرنێتدا نیت</string>
+    <string name="offline_message">پەیوەندی ئینتەرنێتت بپشکنە. ڕەنگە هەندێک ناوەڕۆک بەردەست نەبێت.</string>
+
+
+    <string name="nav_home">سەرەتا</string>
+    <string name="nav_locations">شوێنەکان</string>
+    <string name="nav_premium">پرێمیەم</string>
+    <string name="nav_profile">پرۆفایل</string>
+    <string name="nav_settings">ڕێکخستن</string>
+
+    <string name="error_network">هەڵەی تۆڕ. پەیوەندیت بپشکنە و دووبارە هەوڵ بدە.</string>
+    <string name="error_offline">وا دیارە ئۆفلاینیت.</string>
+    <string name="error_auth_invalid_credentials">ئیمەیڵ یان وشەی نهێنی دروست نییە.</string>
+    <string name="error_auth_email_not_verified">پێش چوونەژوورەوە ئیمەیڵەکەت پشتڕاست بکەرەوە.</string>
+    <string name="error_auth_email_in_use">هەژمارێک بەم ئیمەیڵە هەیە.</string>
+    <string name="error_auth_weak_password">وشەی نهێنی بە لایەنی کەم ٨ پیت بەکاربهێنە.</string>
+    <string name="error_auth_not_signed_in">تۆ نەچوویتە ژوورەوە.</string>
+    <string name="error_auth_google_failed">چوونەژوورەوە بە Google تەواو نەبوو. دووبارە هەوڵ بدە یان ئیمەیڵ بەکاربهێنە.</string>
+    <string name="error_vpn_permission_denied">مۆڵەتی VPNی ئەندرۆید ڕەتکرایەوە. VPN بەبێ ئەو ناتوانێت کار بکات.</string>
+    <string name="error_vpn_server_unavailable">ئەم شوێنە ئێستا بەردەست نییە. شوێنێکی تر تاقی بکەرەوە.</string>
+    <string name="error_vpn_session_expired">دانیشتنی VPN بەسەرچوو. دووبارە پەیوەند بکە.</string>
+    <string name="error_vpn_engine_failure">بزوێنەری VPN هەڵەیەکی ڕاگەیاند.</string>
+    <string name="error_billing_unavailable">کڕین لەم وەشانەدا بەردەست نییە.</string>
+    <string name="error_backend_unavailable">ئەم تایبەتمەندییە پێویستی بە باکئێندی NovaVPN هەیە کە هێشتا پەیوەست نییە.</string>
+    <string name="error_unknown">هەڵەیەکی نەخوازراو ڕوویدا.</string>
+
+    <string name="status_disconnected">پەیوەست نییە</string>
+    <string name="status_connecting">پەیوەست دەبێت</string>
+    <string name="status_connected">پەیوەستە</string>
+    <string name="status_demo_session">دانیشتنی دێمۆ</string>
+    <string name="status_disconnecting">پەیوەندی دەپچڕێت</string>
+    <string name="status_error">هەڵە</string>
+
+    <string name="tier_free">بەخۆڕایی</string>
+    <string name="tier_premium">پرێمیەم</string>
+
+    <string name="home_headline_disconnected">پەیوەست نییە</string>
+    <string name="home_supporting_disconnected">شوێنێک هەڵبژێرە و دانیشتنێک دەست پێبکە.</string>
+    <string name="home_action_connect">پەیوەندیکردن</string>
+    <string name="home_headline_connecting">پەیوەست دەبێت…</string>
+    <string name="home_supporting_connecting">دانیشتن لەگەڵ شوێنی هەڵبژێردراو دروست دەکرێت.</string>
+    <string name="home_headline_demo_active">دانیشتنی دێمۆ چالاکە</string>
+    <string name="home_supporting_demo_active">ئەمە دانیشتنێکی شێوەییە. هیچ ترافیکی VPN ناپارێزرێت.</string>
+    <string name="home_headline_connected">پەیوەستە</string>
+    <string name="home_supporting_connected">دانیشتنێکی VPN چالاکە.</string>
+    <string name="home_action_disconnect">پچڕاندنی پەیوەندی</string>
+    <string name="home_headline_disconnecting">پەیوەندی دەپچڕێت…</string>
+    <string name="home_supporting_disconnecting">دانیشتن بە سەلامەتی دادەخرێت.</string>
+    <string name="home_headline_error">پەیوەندی سەرکەوتوو نەبوو</string>
+    <string name="home_action_try_again">دووبارە هەوڵ بدە</string>
+    <string name="home_error_title">هەڵەی پەیوەندی</string>
+    <string name="home_location_label">شوێن</string>
+    <string name="home_automatic_location">خۆکار (پێشنیارکراو)</string>
+    <string name="home_change_location">گۆڕین</string>
+    <string name="home_session_details">وردەکاری دانیشتن</string>
+    <string name="home_duration">ماوە</string>
+    <string name="home_download">داگرتن</string>
+    <string name="home_upload">بارکردن</string>
+    <string name="home_latency">دواکەوتن</string>
+    <string name="home_server_load">باری سێرڤەر</string>
+    <string name="home_stats_unavailable">ئاماری ترافیک بەردەست نییە چونکە بزوێنەری VPN دابینی ناکات. بەهاکان هەرگیز خەمڵێنراون نین.</string>
+
+    <string name="locations_title">شوێنەکان</string>
+    <string name="locations_search_label">گەڕان بەدوای وڵات یان شار</string>
+    <string name="locations_search_clear">سڕینەوەی گەڕان</string>
+    <string name="locations_auto_select">هەڵبژاردنی شوێنی پێشنیارکراو</string>
+    <string name="locations_available">بەردەستە</string>
+    <string name="locations_unavailable">بەردەست نییە</string>
+    <string name="locations_plan_required">پلان پێویستە</string>
+    <string name="locations_selected">هەڵبژێردراو</string>
+    <string name="locations_empty_title">هیچ شوێنێک نییە</string>
+    <string name="locations_empty_message">کاتالۆگی سێرڤەر ئێستا بەتاڵە.</string>
+    <string name="locations_no_matches_title">هیچ ئەنجامێک نییە</string>
+    <string name="locations_no_matches_message">وڵات یان شاری تر تاقی بکەرەوە.</string>
+
+    <string name="premium_title">پرێمیەم</string>
+    <string name="premium_current_plan">پلانی ئێستا</string>
+    <string name="premium_current_badge">ئێستا</string>
+    <string name="premium_plans_title">پلانەکان</string>
+    <string name="premium_price_pending">نرخ دواتر دیاری دەکرێت</string>
+    <string name="premium_benefits_pending">سوودەکانی پلان ڕادەگەیەنرێن.</string>
+    <string name="premium_free_benefit">هیچ ڕیکلامێک لە پلانی بەخۆڕاییدا نییە.</string>
+    <string name="premium_free_description">پلانی بەخۆڕایی بنەڕەتییە لەم وەشانەدا.</string>
+    <string name="premium_choose_plan">هەڵبژاردنی پلان</string>
+    <string name="premium_purchase_unavailable">کڕین بەردەست نییە</string>
+    <string name="premium_restore">گەڕاندنەوەی کڕینەکان</string>
+    <string name="premium_purchase_error_title">کڕین تەواو نەبوو</string>
+    <string name="premium_billing_info_title">دۆخی پارەدان</string>
+    <string name="premium_billing_info_message">پارەدانی Google Play و ماڵپەڕ پێویستی بە ناسنامەی بەرهەم، پشتڕاستکردنەوەی باکئێند و پێداچوونەوەی سیاسەت هەیە. هیچ لەمانە لەم وەشانەدا ڕێک نەخراوە.</string>
+    <string name="plan_free">بەخۆڕایی</string>
+    <string name="plan_weekly">هەفتانە</string>
+    <string name="plan_monthly">مانگانە</string>
+    <string name="plan_yearly">ساڵانە</string>
+    <string name="plan_period_week">هەفتانە پارە دەدرێت</string>
+    <string name="plan_period_month">مانگانە پارە دەدرێت</string>
+    <string name="plan_period_year">ساڵانە پارە دەدرێت</string>
+
+    <string name="profile_title">پرۆفایل</string>
+    <string name="profile_signed_out_title">نەچوویتە ژوورەوە</string>
+    <string name="profile_signed_out_message">بچۆ ژوورەوە بۆ بەڕێوەبردنی هەژمار، ئامێرەکان و بەشداریکردنت.</string>
+    <string name="profile_email_verified">ئیمەیڵ پشتڕاستکرایەوە</string>
+    <string name="profile_email_unverified">ئیمەیڵ پشتڕاست نەکرایەوە</string>
+    <string name="profile_resend_verification">دووبارە ناردنی ئیمەیڵی پشتڕاستکردنەوە</string>
+    <string name="profile_verification_sent">ئیمەیڵی پشتڕاستکردنەوە نێردرا.</string>
+    <string name="profile_verification_refresh_note">دۆخی پشتڕاستکردنەوە دوای چوونەژوورەوەی دووبارە نوێ دەبێتەوە.</string>
+    <string name="profile_active_device">ئامێری چالاک</string>
+    <string name="profile_manage_devices">بەڕێوەبردنی ئامێرەکان</string>
+    <string name="profile_support">پشتگیری</string>
+    <string name="profile_privacy">تایبەتمەندی</string>
+
+    <string name="auth_sign_in_title">چوونەژوورەوە</string>
+    <string name="auth_register_title">دروستکردنی هەژمار</string>
+    <string name="auth_secure_title">چوونەژوورەوەی پارێزراو</string>
+    <string name="auth_secure_message">هەژمارەکان لە ڕێگەی Firebase Authentication بەڕێوەدەبرێن. لە کاتی تۆمارکردن ئیمەیڵی پشتڕاستکردنەوە دەنێردرێت؛ پشتڕاستی بکەرەوە بۆ پاراستنی هەژمارەکەت.</string>
+    <string name="auth_email_label">ئیمەیڵ</string>
+    <string name="auth_password_label">وشەی نهێنی</string>
+    <string name="auth_password_hint">بە لایەنی کەم ٨ پیت</string>
+    <string name="auth_display_name_label">ناوی پیشاندراو</string>
+    <string name="auth_error_title">چوونەژوورەوە سەرکەوتوو نەبوو</string>
+    <string name="auth_switch_to_register">لە جیاتی ئەوە هەژمارێک دروست بکە</string>
+    <string name="auth_switch_to_sign_in">پێشتر هەژمارم هەیە</string>
+    <string name="auth_google_sign_in">بەردەوامبوون بە Google</string>
+
+    <string name="settings_title">ڕێکخستن</string>
+    <string name="settings_appearance">ڕوخسار</string>
+    <string name="settings_theme_system">بەپێی سیستەم</string>
+    <string name="settings_theme_light">ڕووناک</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_language">زمان</string>
+    <string name="settings_language_subtitle">زمانی ڕووکار</string>
+    <string name="settings_connection">پەیوەندی</string>
+    <string name="settings_auto_reconnect">دووبارە پەیوەستبوونەوەی خۆکار</string>
+    <string name="settings_auto_reconnect_subtitle">دوای پچڕانێکی نەخوازراو دووبارە پەیوەند ببەستەرەوە. بە شێوەی بنەڕەتی ناچالاکە.</string>
+    <string name="settings_split_tunneling">دابەشکردنی تونێل</string>
+    <string name="settings_split_tunneling_subtitle">ئەپەکان هەڵبژێرە بۆ زیادکردن یان لابردن</string>
+    <string name="settings_notifications">ئاگادارکردنەوەکان</string>
+    <string name="settings_notifications_subtitle">بەڕێوەبردنی جۆرەکانی ئاگادارکردنەوە</string>
+    <string name="settings_protection">پاراستن</string>
+    <string name="settings_protection_title">هەڵبژاردەکانی پاراستن لە ئەندرۆید</string>
+    <string name="settings_protection_message">NovaVPN دوای پچڕان ترافیک ناگیرێت و کلێکی کوژاندنەوەی ئاستی سیستەمی نییە. بۆ پاراستنی هەمیشەیی، Always-on VPN و «Block connections without VPN» لە ئەندرۆید بەکاربهێنە ئەگەر ئامێرەکەت پشتگیری دەکات.</string>
+    <string name="settings_open_vpn_settings">کردنەوەی ڕێکخستنەکانی VPNی ئەندرۆید</string>
+    <string name="settings_more">زیاتر</string>
+    <string name="settings_support">پشتگیری</string>
+    <string name="settings_privacy">تایبەتمەندی</string>
+    <string name="settings_about">دەربارە</string>
+    <string name="settings_security_note_title">وەشانی گەشەپێدان</string>
+    <string name="settings_security_note_message">هیچ تونێلێکی VPN لەم وەشانەدا دروست ناکرێت. پشت بەمە مەبەستە بۆ تایبەتمەندی یان ئاسایش.</string>
+
+    <string name="notifications_delivery_title">ناردنی ئاگادارکردنەوە ڕێک نەخراوە</string>
+    <string name="notifications_delivery_message">هەڵبژاردنەکان لەم ئامێرەدا پاشەکەوت دەکرێن. Firebase Cloud Messaging پێویستە بۆ ناردنی ئاگادارکردنەوەکان.</string>
+    <string name="notifications_subscription">نوێکردنەوەی بەشداری</string>
+    <string name="notifications_subscription_subtitle">نوێکردنەوە، بەسەرچوون و دۆخی پارەدان</string>
+    <string name="notifications_announcements">ڕاگەیاندنی خزمەتگوزاری</string>
+    <string name="notifications_announcements_subtitle">هەواڵی بەرهەم و خزمەتگوزاری</string>
+    <string name="notifications_maintenance">چاککردنەوە و پچڕان</string>
+    <string name="notifications_maintenance_subtitle">چاککردنەوەی پلانکراو و نوێکردنەوەی ڕووداوەکان</string>
+    <string name="notifications_promotions">ڕیکلامەکان</string>
+    <string name="notifications_promotions_subtitle">نامەی بازاڕکردن. بە شێوەی بنەڕەتی ناچالاک و تەنها بە ڕەزامەندی.</string>
+
+    <string name="language_system">زمانی بنەڕەتی سیستەم</string>
+    <string name="language_english">ئینگلیزی</string>
+    <string name="language_arabic">عەرەبی</string>
+    <string name="language_kurdish_sorani">کوردی (سۆرانی)</string>
+    <string name="language_draft_badge">ڕەشنووس</string>
+    <string name="language_pending_title">لیستی زمانەکان لە چاوەڕوانیدایە</string>
+    <string name="language_pending_message">زمانەکانی کۆتایی بۆ بڵاوکردنەوە دڵنیا نەکراونەتەوە. وەرگێڕانی عەرەبی و کوردی ڕەشنووسن و پێویستیان بە پێداچوونەوەی زمانزانێکی شارەزا هەیە.</string>
+
+    <string name="split_demo_title">تەنها پاشەکەوتکراو</string>
+    <string name="split_demo_message">هەڵبژاردنەکەت لەم ئامێرەدا پاشەکەوت دەکرێت. بەسەر هیچ پەیوەندی VPN نادات چونکە بزوێنەری VPN یەک نەخراوە.</string>
+    <string name="split_mode_off">ناچالاک</string>
+    <string name="split_mode_off_description">هەموو ئەپەکان دانیشتنی VPN بەکاردەهێنن.</string>
+    <string name="split_mode_include">هەڵبژێردراوەکان زیاد بکە</string>
+    <string name="split_mode_include_description">تەنها ئەپە هەڵبژێردراوەکان VPN بەکاردەهێنن. هەڵبژێردراو: %1$d</string>
+    <string name="split_mode_exclude">هەڵبژێردراوەکان لابدە</string>
+    <string name="split_mode_exclude_description">ئەپە هەڵبژێردراوەکان VPN تێدەپەڕێنن. هەڵبژێردراو: %1$d</string>
+    <string name="split_search_label">گەڕان بەدوای ئەپەکان</string>
+    <string name="split_select_mode_title">دۆخێک هەڵبژێرە</string>
+    <string name="split_select_mode_message">دۆخی زیادکردن یان لابردن هەڵبژێرە بۆ هەڵبژاردنی ئەپەکان. گۆڕینی دۆخ هەڵبژاردنی دۆخی تر دەسڕێتەوە.</string>
+    <string name="split_no_apps_title">هیچ ئەپێک نەدۆزرایەوە</string>
+    <string name="split_no_apps_message">نەتوانرا ئەپەکان لەم ئامێرەدا لیست بکرێن.</string>
+    <string name="split_no_matches_title">هیچ ئەپی گونجاو نییە</string>
+    <string name="split_no_matches_message">گەڕانێکی تر تاقی بکەرەوە.</string>
+
+    <string name="devices_title">ئامێرەکان</string>
+    <string name="devices_policy_title">یەک ئامێری چالاک</string>
+    <string name="devices_policy_message">NovaVPN ڕێگە بە یەک ئامێری چالاک بۆ هەر هەژمارێک دەدات. لە بەرهەمهێناندا ئەمە لەلایەن باکئێندەوە جێبەجێ دەکرێت نەک ئەپەکە.</string>
+    <string name="devices_this_device">ئەم ئامێرە</string>
+    <string name="devices_transfer_action">گواستنەوەی دانیشتن بۆ ئەم ئامێرە</string>
+    <string name="devices_transfer_unavailable">گواستنەوە ناچالاکە تا خزمەتگوزاری باکئێند پەیوەست بێت.</string>
+
+    <string name="support_title">پشتگیری</string>
+    <string name="support_channels_pending_title">کەناڵەکانی پشتگیری لە چاوەڕوانیدان</string>
+    <string name="support_channels_pending_message">وردەکاری پشتگیری فەرمی ئیمەیڵ و WhatsApp هێشتا ڕێک نەخراوە. کاتێک دامەزرا لێرە دەردەکەون.</string>
+    <string name="support_service_status">دۆخی خزمەتگوزاری</string>
+    <string name="support_status_unavailable">دۆخی زیندوو لەم وەشانەدا بەردەست نییە.</string>
+    <string name="support_troubleshooting_title">چارەسەرکردنی کێشە</string>
+    <string name="support_contact_title">پەیوەندی</string>
+    <string name="support_contact_unavailable">هیچ کەناڵێکی پشتگیری لەم وەشانەدا ڕێک نەخراوە. وردەکاری هەژمارەکەت بۆ هیچ شوێنێک مەنێرە تا کەناڵێکی فەرمی بڵاو دەکرێتەوە.</string>
+    <string name="support_faq_connect_q">بۆچی VPN بەردەست نییە؟</string>
+    <string name="support_faq_connect_a">هێشتا هیچ دابینکەرێکی VPN یەک نەخراوە. شوێنەکان و پەیوەندییەکان دوای پەسەندکردنی دابینکەر و بزوێنەری OpenVPNی دەردەکەون.</string>
+    <string name="support_faq_protection_q">ئایا NovaVPN ترافیک دەگرێت ئەگەر پەیوەندی پچڕا؟</string>
+    <string name="support_faq_protection_a">نەخێر. کلێکی کوژاندنەوەی ئاستی سیستەم نییە. دەتوانیت Always-on VPN و ڕێکخستنی داخستن لە ئەندرۆید بەکاربهێنیت ئەگەر ئامێرەکەت پشتگیری دەکات.</string>
+    <string name="support_faq_stats_q">بۆچی ئاماری خێرایی و داتا بەردەست نییە؟</string>
+    <string name="support_faq_stats_a">ئامار تەنها کاتێک پیشان دەدرێت کە بزوێنەری VPN دابینی دەکات. هیچ بزوێنەرێک پەیوەست نییە، بۆیە بەهاکان وەک بەردەست نەبوو پیشان دەدرێن نەک خەمڵێنراو.</string>
+    <string name="support_faq_account_q">دەتوانم هەژمارەکەم لە ئامێرێکی تر بەکاربهێنم؟</string>
+    <string name="support_faq_account_a">سیاسەت یەک ئامێری چالاکە لە جارێکدا لەگەڵ گواستنەوەی ڕوون. جێبەجێکردن و گواستنەوە لەم وەشانەدا جێبەجێ نەکراون.</string>
+
+    <string name="privacy_draft_title">کورتەی ڕەشنووس</string>
+    <string name="privacy_draft_message">ئەمە کورتەیەکی ناو ئەپە، نەک سیاسەتی تایبەتمەندی یاسایی کۆتایی. سیاسەت پێویستی بە پێداچوونەوەی یاسایی هەیە پێش بڵاوکردنەوە.</string>
+    <string name="privacy_collect_title">ئەم وەشانە چی کۆدەکاتەوە</string>
+    <string name="privacy_collect_body">ئیمەیڵی هەژمار، ناوی پیشاندراو و ناسنامەی بەکارهێنەری Firebase لە ڕێگەی Firebase Authentication پرۆسێس دەکرێن، و پرۆفایلێکی گشتی لە Cloud Firestore پاشەکەوت دەکرێت. هەڵبژاردنەکانی ئەپ لە ئامێرەکەتدا دەمێننەوە. هیچ شیکاری، ڕاپۆرتی کێشە یان ڕیکلام ڕێک نەخراوە.</string>
+    <string name="privacy_vpn_title">ترافیکی VPN</string>
+    <string name="privacy_vpn_body">هیچ دابینکەرێکی VPN پەیوەست نییە، بۆیە هیچ تونێلێکی VPN ناکرێتەوە و هیچ ترافیکی تۆڕ بە NovaVPN ناڕوات. هیچ سێرڤەری VPNی ڕاستەقینە و تۆمارکردنی ترافیک لەم وەشانەدا نییە.</string>
+    <string name="privacy_future_title">یەکخستنەکانی پلانکراو</string>
+    <string name="privacy_future_body">پارەدان، ئاگادارکردنەوەی پەیامی و دابینکەرێکی VPN پلانکراون. هەریەکەیان پێویستی بە ئاشکراکردنی نوێ هەیە، و شیکاری و ڕیکلامەکان دەبێت شەرتی ڕەزامەندی بەجێبگەیەنن.</string>
+    <string name="privacy_never_title">ئەوەی NovaVPN نابێت هەرگیز کۆی بکاتەوە</string>
+    <string name="privacy_never_body">مێژووی وێبگەڕان، داواکارییەکانی DNS یان شوێنەکانی ترافیک شیکاری بەرهەم نین و نابێت کۆبکرێنەوە. داتای کارپێکردن دەبێت سنووردار بێت و ئاشکرا بکرێت و بۆ ماوەی دیاریکراو هەڵبگیرێت.</string>
+    <string name="privacy_retention_title">هەڵگرتن</string>
+    <string name="privacy_retention_body">هیچ داتای خزمەتگوزاری لەم وەشانەدا ناهەڵگیرێت. ماوەی هەڵگرتنی تۆمارەکانی داهاتوو، شیکاری و داتای پشتگیری هێشتا دیاری نەکراون.</string>
+
+    <string name="about_provider_label">دابینکەری VPN</string>
+    <string name="about_backend_label">باکئێند</string>
+    <string name="about_billing_label">پارەدان</string>
+    <string name="about_not_configured">ڕێک نەخراوە</string>
+    <string name="about_backend_firebase">Firebase (novavpn-15922)</string>
+    <string name="about_distribution_label">دابەشکردن</string>
+    <string name="about_description">NovaVPN بە قۆناغی پشتڕاستکراو دروست دەکرێت. ئەم وەشانە بنەمایەکی تەکنیکییە: ڕووکار و پێکهاتە پیشان دەدات بەبێ ئەوەی بانگەشەی خزمەتگوزارییەکی VPNی کارکەر بکات.</string>
+    <string name="about_built_with">بە Kotlin و Jetpack Compose و Material 3 و Hilt دروستکراوە.</string>
+    <string name="status_not_available">بەردەست نییە</string>
+    <string name="home_headline_not_configured">VPN بەردەست نییە</string>
+    <string name="home_supporting_not_configured">هێشتا هیچ دابینکەرێکی VPN پەیوەست نەکراوە.</string>
+    <string name="home_no_location_available">هیچ شوێنێک بەردەست نییە</string>
+    <string name="home_provider_status_title">دۆخی دابینکەر</string>
+    <string name="home_provider_status_configured">دابینکەری VPN پەیوەستە.</string>
+    <string name="home_provider_status_not_configured">دابینکەری VPN یەک نەخراوە. هێشتا پەیوەندی دروست ناکرێت.</string>
+    <string name="locations_provider_missing_title">هیچ دابینکەرێکی VPN نییە</string>
+    <string name="locations_provider_missing_message">شوێنەکان دوای یەکخستنی دابینکەری VPN دەردەکەون.</string>
+    <string name="premium_billing_title">پارەدان ڕێک نەخراوە</string>
+    <string name="premium_billing_message">کڕین ناچالاکە تا Google Play Billing و پشتڕاستکردنەوەی باکئێند ڕێکبخرێن.</string>
+    <string name="profile_device_backend_status">باکئێند پێویستە</string>
+    <string name="about_distribution_development">وەشانی گەشەپێدان</string>
+    <string name="error_vpn_provider_not_configured">دابینکەری VPN هێشتا ڕێک نەخراوە.</string>
+</resources>
+

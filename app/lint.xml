@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      Adaptive icons require the -v26 qualifier to be compiled by AAPT2; merging
+      them into mipmap-anydpi fails resource linking. Monochrome is provided in
+      the -v33 variant because API 26 launchers must not receive that tag.
+    -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+    <issue id="MonochromeLauncherIcon">
+        <ignore path="src/main/res/mipmap-anydpi-v26/ic_launcher.xml" />
+    </issue>
+</lint>

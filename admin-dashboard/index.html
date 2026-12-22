@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaVPN Admin - Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">NovaVPN <strong>Admin</strong></span>
+      </div>
+
+      <p class="env-badge" role="note">DEMO DATA - no backend connection</p>
+
+      <nav aria-label="Admin modules" class="module-nav">
+        <button type="button" data-module="overview" aria-current="page">Overview</button>
+        <button type="button" data-module="users">Users</button>
+        <button type="button" data-module="subscriptions">Subscriptions</button>
+        <button type="button" data-module="servers">Servers</button>
+        <button type="button" data-module="plans">Plans &amp; promotions</button>
+        <button type="button" data-module="announcements">Announcements</button>
+        <button type="button" data-module="notifications">Notifications</button>
+        <button type="button" data-module="support">Support tickets</button>
+        <button type="button" data-module="analytics">Analytics</button>
+        <button type="button" data-module="settings">Settings</button>
+        <button type="button" data-module="audit">Audit logs</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <label for="role-select">Preview role (UI only)</label>
+        <select id="role-select">
+          <option value="superadmin">Super admin</option>
+          <option value="support">Support</option>
+          <option value="readonly">Read-only</option>
+        </select>
+        <p>Hiding controls here is not security. The backend must enforce every permission.</p>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1 id="page-title">Overview</h1>
+        <span class="pill pill-warn">Not connected to a backend</span>
+      </header>
+      <main id="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

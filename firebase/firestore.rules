@@ -1,0 +1,91 @@
+rules_version = '2';
+
+// NovaVPN Firestore rules - DRAFT.
+// Not deployed: no Firebase project exists yet. Review with a security engineer
+// before use. The admin dashboard is front-end only; every privileged mutation
+// must go through trusted backend code (Cloud Functions / Cloud Run).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // The admin role must be a server-set custom claim, never client data.
+    function isAdmin() {
+      return signedIn() && request.auth.token.get('admin', false) == true;
+    }
+
+    function clientWritableUserFields() {
+      return ['profile', 'preferences', 'updatedAt'];
+    }
+
+    match /users/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+
+      allow create: if isSelf(uid)
+        && request.resource.data.keys().hasOnly(['profile', 'preferences', 'updatedAt', 'createdAt'])
+        && request.resource.data.profile.displayName is string
+        && request.resource.data.profile.displayName.size() <= 40;
+
+      // Users may only change their own profile/preferences. Suspension,
+      // roles and subscription changes happen through backend code.
+      allow update: if isSelf(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(clientWritableUserFields());
+
+      // Account deletion runs through a trusted backend flow.
+      allow delete: if false;
+
+      match /devices/{deviceId} {
+        allow read: if isSelf(uid) || isAdmin();
+        // Device registration and transfer are backend-mediated (one active device).
+        allow write: if false;
+      }
+
+      match /subscription/{docId} {
+        allow read: if isSelf(uid) || isAdmin();
+        // Entitlements are written only by the verified billing backend.
+        allow write: if false;
+      }
+    }
+
+    match /servers/{serverId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /announcements/{announcementId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /supportTickets/{ticketId} {
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid', 'subject', 'message', 'status', 'createdAt', 'updatedAt'])
+        && request.resource.data.subject is string
+        && request.resource.data.subject.size() <= 120
+        && request.resource.data.message is string
+        && request.resource.data.message.size() <= 4000
+        && request.resource.data.status == 'open';
+      allow read: if signedIn() && (resource.data.uid == request.auth.uid || isAdmin());
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /adminLogs/{logId} {
+      allow read: if isAdmin();
+      // Audit records are append-only and written by the backend only.
+      allow write: if false;
+    }
+
+    // Default deny for everything else.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

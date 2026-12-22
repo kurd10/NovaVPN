@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "421712869527",
+    "project_id": "novavpn-15922",
+    "storage_bucket": "novavpn-15922.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421712869527:android:04f6d86c59ba4f3e8e51d2",
+        "android_client_info": {
+          "package_name": "com.novavpn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421712869527-vml9gsb6gqgs7n4af1jq0g9f78subnli.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCyFxwQ3u9KvUgiROik2MAEAvsR04Ytwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421712869527-vml9gsb6gqgs7n4af1jq0g9f78subnli.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421712869527:android:fab465111a7db9188e51d2",
+        "android_client_info": {
+          "package_name": "com.novavpn.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421712869527-ra5bgolml3omei8g0gohohei9o7pr2pd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.novavpn.debug",
+            "certificate_hash": "62a078d42677357a0acceb8c6b4d0ef456ec3a10"
+          }
+        },
+        {
+          "client_id": "421712869527-vml9gsb6gqgs7n4af1jq0g9f78subnli.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCyFxwQ3u9KvUgiROik2MAEAvsR04Ytwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421712869527-vml9gsb6gqgs7n4af1jq0g9f78subnli.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

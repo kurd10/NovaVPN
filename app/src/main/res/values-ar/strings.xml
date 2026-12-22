@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Arabic draft translation.
+  NOT RELEASE-READY: drafted by an AI and requires review by a fluent human
+  reviewer before launch (plan Phase 11). The final launch language list is an
+  open product decision.
+-->
+<resources>
+    <string name="app_name">NovaVPN</string>
+
+    <string name="action_back">رجوع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_dismiss">إغلاق</string>
+    <string name="action_sign_in">تسجيل الدخول</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+    <string name="action_create_account">إنشاء حساب</string>
+    <string name="value_unavailable">غير متاح</string>
+
+    <string name="state_loading">جارٍ التحميل…</string>
+    <string name="state_error_title">حدث خطأ ما</string>
+    <string name="offline_title">أنت غير متصل بالإنترنت</string>
+    <string name="offline_message">تحقق من اتصالك بالإنترنت. قد يكون بعض المحتوى غير متاح.</string>
+
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_locations">المواقع</string>
+    <string name="nav_premium">المميزة</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="error_network">خطأ في الشبكة. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="error_offline">يبدو أنك غير متصل بالإنترنت.</string>
+    <string name="error_auth_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="error_auth_email_not_verified">تحقق من بريدك الإلكتروني قبل تسجيل الدخول.</string>
+    <string name="error_auth_email_in_use">يوجد حساب بهذا البريد الإلكتروني بالفعل.</string>
+    <string name="error_auth_weak_password">استخدم كلمة مرور من 8 أحرف على الأقل.</string>
+    <string name="error_auth_not_signed_in">أنت غير مسجل الدخول.</string>
+    <string name="error_auth_google_failed">لم يكتمل تسجيل الدخول عبر Google. حاول مرة أخرى أو استخدم البريد الإلكتروني.</string>
+    <string name="error_vpn_permission_denied">تم رفض إذن VPN من أندرويد. لا يمكن تشغيل VPN بدونه.</string>
+    <string name="error_vpn_server_unavailable">هذا الموقع غير متاح الآن. جرّب موقعًا آخر.</string>
+    <string name="error_vpn_session_expired">انتهت جلسة VPN. اتصل مرة أخرى.</string>
+    <string name="error_vpn_engine_failure">أبلغ محرك VPN عن فشل.</string>
+    <string name="error_billing_unavailable">عمليات الشراء غير متاحة في هذا الإصدار.</string>
+    <string name="error_backend_unavailable">تحتاج هذه الميزة إلى خادم NovaVPN الخلفي، وهو غير متصل بعد.</string>
+    <string name="error_unknown">حدث خطأ غير متوقع.</string>
+
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جارٍ الاتصال</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_demo_session">جلسة تجريبية</string>
+    <string name="status_disconnecting">جارٍ قطع الاتصال</string>
+    <string name="status_error">خطأ</string>
+
+    <string name="tier_free">مجاني</string>
+    <string name="tier_premium">مميز</string>
+
+    <string name="home_headline_disconnected">غير متصل</string>
+    <string name="home_supporting_disconnected">اختر موقعًا وابدأ جلسة.</string>
+    <string name="home_action_connect">اتصال</string>
+    <string name="home_headline_connecting">جارٍ الاتصال…</string>
+    <string name="home_supporting_connecting">إنشاء جلسة مع الموقع المحدد.</string>
+    <string name="home_headline_demo_active">الجلسة التجريبية نشطة</string>
+    <string name="home_supporting_demo_active">هذه جلسة محاكاة. لا تتم حماية أي حركة مرور VPN.</string>
+    <string name="home_headline_connected">متصل</string>
+    <string name="home_supporting_connected">جلسة VPN نشطة.</string>
+    <string name="home_action_disconnect">قطع الاتصال</string>
+    <string name="home_headline_disconnecting">جارٍ قطع الاتصال…</string>
+    <string name="home_supporting_disconnecting">إغلاق الجلسة بأمان.</string>
+    <string name="home_headline_error">فشل الاتصال</string>
+    <string name="home_action_try_again">حاول مرة أخرى</string>
+    <string name="home_error_title">خطأ في الاتصال</string>
+    <string name="home_location_label">الموقع</string>
+    <string name="home_automatic_location">تلقائي (موصى به)</string>
+    <string name="home_change_location">تغيير</string>
+    <string name="home_session_details">تفاصيل الجلسة</string>
+    <string name="home_duration">المدة</string>
+    <string name="home_download">التنزيل</string>
+    <string name="home_upload">الرفع</string>
+    <string name="home_latency">زمن الاستجابة</string>
+    <string name="home_server_load">حمل الخادم</string>
+    <string name="home_stats_unavailable">إحصاءات حركة المرور غير متاحة لأن محرك VPN لا يوفرها. لا يتم تقدير القيم أبدًا.</string>
+
+    <string name="locations_title">المواقع</string>
+    <string name="locations_search_label">ابحث عن دولة أو مدينة</string>
+    <string name="locations_search_clear">مسح البحث</string>
+    <string name="locations_auto_select">اختيار الموقع الموصى به</string>
+    <string name="locations_available">متاح</string>
+    <string name="locations_unavailable">غير متاح</string>
+    <string name="locations_plan_required">يتطلب خطة</string>
+    <string name="locations_selected">محدد</string>
+    <string name="locations_empty_title">لا توجد مواقع</string>
+    <string name="locations_empty_message">كتالوج الخوادم فارغ حاليًا.</string>
+    <string name="locations_no_matches_title">لا توجد نتائج</string>
+    <string name="locations_no_matches_message">جرّب دولة أو مدينة أخرى.</string>
+
+    <string name="premium_title">المميزة</string>
+    <string name="premium_current_plan">الخطة الحالية</string>
+    <string name="premium_current_badge">الحالية</string>
+    <string name="premium_plans_title">الخطط</string>
+    <string name="premium_price_pending">سيتم تحديد السعر لاحقًا</string>
+    <string name="premium_benefits_pending">سيتم الإعلان عن مزايا الخطط.</string>
+    <string name="premium_free_benefit">لا إعلانات في الخطة المجانية.</string>
+    <string name="premium_free_description">الخطة المجانية هي الافتراضية في هذا الإصدار.</string>
+    <string name="premium_choose_plan">اختر الخطة</string>
+    <string name="premium_purchase_unavailable">الشراء غير متاح</string>
+    <string name="premium_restore">استعادة المشتريات</string>
+    <string name="premium_purchase_error_title">لم تكتمل عملية الشراء</string>
+    <string name="premium_billing_info_title">حالة الفوترة</string>
+    <string name="premium_billing_info_message">تتطلب الفوترة عبر Google Play والدفع عبر الموقع معرّفات منتجات وتحققًا من الخادم ومراجعة للسياسات. لا شيء من ذلك مهيأ في هذا الإصدار.</string>
+    <string name="plan_free">مجانية</string>
+    <string name="plan_weekly">أسبوعية</string>
+    <string name="plan_monthly">شهرية</string>
+    <string name="plan_yearly">سنوية</string>
+    <string name="plan_period_week">تُفوتر أسبوعيًا</string>
+    <string name="plan_period_month">تُفوتر شهريًا</string>
+    <string name="plan_period_year">تُفوتر سنويًا</string>
+
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_signed_out_title">لم تسجّل الدخول</string>
+    <string name="profile_signed_out_message">سجّل الدخول لإدارة حسابك وأجهزتك واشتراكك.</string>
+    <string name="profile_email_verified">البريد الإلكتروني مُتحقق</string>
+    <string name="profile_email_unverified">البريد الإلكتروني غير مُتحقق</string>
+    <string name="profile_resend_verification">إعادة إرسال بريد التحقق</string>
+    <string name="profile_verification_sent">تم إرسال بريد التحقق.</string>
+    <string name="profile_verification_refresh_note">تتحدث حالة التحقق بعد تسجيل الدخول مرة أخرى.</string>
+    <string name="profile_active_device">الجهاز النشط</string>
+    <string name="profile_manage_devices">إدارة الأجهزة</string>
+    <string name="profile_support">الدعم</string>
+    <string name="profile_privacy">الخصوصية</string>
+
+    <string name="auth_sign_in_title">تسجيل الدخول</string>
+    <string name="auth_register_title">إنشاء حساب</string>
+    <string name="auth_secure_title">تسجيل دخول آمن</string>
+    <string name="auth_secure_message">تتم إدارة الحسابات عبر Firebase Authentication. عند التسجيل يُرسل بريد تحقق؛ تحقق منه لتأمين حسابك.</string>
+    <string name="auth_email_label">البريد الإلكتروني</string>
+    <string name="auth_password_label">كلمة المرور</string>
+    <string name="auth_password_hint">8 أحرف على الأقل</string>
+    <string name="auth_display_name_label">الاسم الظاهر</string>
+    <string name="auth_error_title">فشل تسجيل الدخول</string>
+    <string name="auth_switch_to_register">أنشئ حسابًا بدلًا من ذلك</string>
+    <string name="auth_switch_to_sign_in">لدي حساب بالفعل</string>
+    <string name="auth_google_sign_in">المتابعة باستخدام Google</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme_system">حسب النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_subtitle">لغة الواجهة</string>
+    <string name="settings_connection">الاتصال</string>
+    <string name="settings_auto_reconnect">إعادة الاتصال التلقائي</string>
+    <string name="settings_auto_reconnect_subtitle">أعد الاتصال بعد انقطاع غير متوقع. معطّل افتراضيًا.</string>
+    <string name="settings_split_tunneling">تقسيم النفق</string>
+    <string name="settings_split_tunneling_subtitle">اختر التطبيقات المراد تضمينها أو استبعادها</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_notifications_subtitle">إدارة فئات الإشعارات</string>
+    <string name="settings_protection">الحماية</string>
+    <string name="settings_protection_title">خيارات الحماية في أندرويد</string>
+    <string name="settings_protection_message">لا يحجب NovaVPN حركة المرور بعد قطع الاتصال وليس لديه مفتاح إيقاف على مستوى النظام. للحماية الدائمة، استخدم إعداد Always-on VPN و«حظر الاتصالات بدون VPN» في أندرويد حيث يدعمها جهازك.</string>
+    <string name="settings_open_vpn_settings">فتح إعدادات VPN في أندرويد</string>
+    <string name="settings_more">المزيد</string>
+    <string name="settings_support">الدعم</string>
+    <string name="settings_privacy">الخصوصية</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_security_note_title">إصدار تطويري</string>
+    <string name="settings_security_note_message">لا يتم إنشاء نفق VPN في هذا الإصدار. لا تعتمد عليه للخصوصية أو الأمان.</string>
+
+    <string name="notifications_delivery_title">تسليم الإشعارات الفورية غير مهيأ</string>
+    <string name="notifications_delivery_message">تُحفظ التفضيلات على هذا الجهاز. يلزم Firebase Cloud Messaging لتسليم الإشعارات.</string>
+    <string name="notifications_subscription">تحديثات الاشتراك</string>
+    <string name="notifications_subscription_subtitle">التجديد والانتهاء وحالة الفوترة</string>
+    <string name="notifications_announcements">إعلانات الخدمة</string>
+    <string name="notifications_announcements_subtitle">أخبار المنتج والخدمة</string>
+    <string name="notifications_maintenance">الصيانة والانقطاعات</string>
+    <string name="notifications_maintenance_subtitle">الصيانة المخططة وتحديثات الحوادث</string>
+    <string name="notifications_promotions">العروض الترويجية</string>
+    <string name="notifications_promotions_subtitle">رسائل تسويقية. معطّلة افتراضيًا وفقط بموافقتك.</string>
+
+    <string name="language_system">لغة النظام الافتراضية</string>
+    <string name="language_english">الإنجليزية</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_kurdish_sorani">الكردية (السورانية)</string>
+    <string name="language_draft_badge">مسودة</string>
+    <string name="language_pending_title">قائمة اللغات قيد الانتظار</string>
+    <string name="language_pending_message">لم يتم تأكيد لغات الإطلاق النهائية. الترجمات العربية والكردية مسودات وتحتاج إلى مراجعة بشرية متقنة.</string>
+
+    <string name="split_demo_title">محفوظ فقط</string>
+    <string name="split_demo_message">يُحفظ اختيارك على هذا الجهاز. لا يُطبق على أي اتصال VPN لأن محرك VPN غير مدمج.</string>
+    <string name="split_mode_off">إيقاف</string>
+    <string name="split_mode_off_description">كل التطبيقات تستخدم جلسة VPN.</string>
+    <string name="split_mode_include">تضمين التطبيقات المحددة</string>
+    <string name="split_mode_include_description">التطبيقات المحددة فقط تستخدم VPN. المحدد: %1$d</string>
+    <string name="split_mode_exclude">استبعاد التطبيقات المحددة</string>
+    <string name="split_mode_exclude_description">التطبيقات المحددة تتجاوز VPN. المحدد: %1$d</string>
+    <string name="split_search_label">ابحث عن تطبيقات</string>
+    <string name="split_select_mode_title">اختر وضعًا</string>
+    <string name="split_select_mode_message">اختر وضع التضمين أو الاستبعاد لاختيار التطبيقات. تبديل الأوضاع يمسح اختيار الوضع الآخر.</string>
+    <string name="split_no_apps_title">لا توجد تطبيقات</string>
+    <string name="split_no_apps_message">تعذّر سرد التطبيقات القابلة للتشغيل على هذا الجهاز.</string>
+    <string name="split_no_matches_title">لا توجد تطبيقات مطابقة</string>
+    <string name="split_no_matches_message">جرّب بحثًا آخر.</string>
+
+    <string name="devices_title">الأجهزة</string>
+    <string name="devices_policy_title">جهاز نشط واحد</string>
+    <string name="devices_policy_message">يسمح NovaVPN بجهاز نشط واحد لكل حساب. في الإنتاج يتم فرض ذلك من الخادم الخلفي وليس من التطبيق.</string>
+    <string name="devices_this_device">هذا الجهاز</string>
+    <string name="devices_transfer_action">نقل الجلسة إلى هذا الجهاز</string>
+    <string name="devices_transfer_unavailable">النقل معطّل حتى يتم ربط خدمة الخادم الخلفي.</string>
+
+    <string name="support_title">الدعم</string>
+    <string name="support_channels_pending_title">قنوات الدعم قيد الانتظار</string>
+    <string name="support_channels_pending_message">لم يتم إعداد تفاصيل الدعم الرسمية عبر البريد الإلكتروني وWhatsApp بعد. ستظهر هنا عند إنشائها.</string>
+    <string name="support_service_status">حالة الخدمة</string>
+    <string name="support_status_unavailable">الحالة المباشرة غير متاحة في هذا الإصدار.</string>
+    <string name="support_troubleshooting_title">استكشاف الأخطاء</string>
+    <string name="support_contact_title">التواصل</string>
+    <string name="support_contact_unavailable">لا توجد قناة دعم مهيأة في هذا الإصدار. لا ترسل تفاصيل حسابك إلى أي مكان حتى تُنشر قناة رسمية.</string>
+    <string name="support_faq_connect_q">لماذا VPN غير متاح؟</string>
+    <string name="support_faq_connect_a">لم يتم دمج مزود VPN بعد. تصبح المواقع والاتصالات متاحة بعد اعتماد مزود ومحرك OpenVPN الخاص به.</string>
+    <string name="support_faq_protection_q">هل يحجب NovaVPN حركة المرور إذا انقطع الاتصال؟</string>
+    <string name="support_faq_protection_a">لا. لا يوجد مفتاح إيقاف على مستوى النظام. يمكنك استخدام إعدادات Always-on VPN والحظر في أندرويد للحجب على مستوى النظام إذا كان جهازك يدعمها.</string>
+    <string name="support_faq_stats_q">لماذا إحصاءات السرعة والبيانات غير متاحة؟</string>
+    <string name="support_faq_stats_a">تُعرض الإحصاءات فقط عندما يوفرها محرك VPN. لا يوجد محرك متصل، لذا تُعرض القيم كغير متاحة بدلًا من تقديرها.</string>
+    <string name="support_faq_account_q">هل يمكنني استخدام حسابي على جهاز آخر؟</string>
+    <string name="support_faq_account_a">السياسة هي جهاز نشط واحد في كل مرة مع نقل صريح. لم يتم تنفيذ الفرض على الخادم أو النقل في هذا الإصدار.</string>
+
+    <string name="privacy_draft_title">ملخص مسودة</string>
+    <string name="privacy_draft_message">هذا ملخص داخل التطبيق وليس سياسة الخصوصية القانونية النهائية. تحتاج السياسة إلى مراجعة قانونية قبل الإطلاق.</string>
+    <string name="privacy_collect_title">ما يجمعه هذا الإصدار</string>
+    <string name="privacy_collect_body">تتم معالجة البريد الإلكتروني والاسم الظاهر ومعرّف مستخدم Firebase عبر Firebase Authentication، ويُخزّن ملف تعريف عام في Cloud Firestore. تبقى تفضيلات التطبيق على جهازك. لا توجد تحليلات أو تقارير أعطال أو إعلانات مهيأة.</string>
+    <string name="privacy_vpn_title">حركة مرور VPN</string>
+    <string name="privacy_vpn_body">لا يوجد مزود VPN متصل، لذا لا يُفتح أي نفق VPN ولا تمر أي حركة شبكة عبر NovaVPN. لا يوجد خادم VPN حقيقي ولا تسجيل لحركة المرور في هذا الإصدار.</string>
+    <string name="privacy_future_title">التكاملات المخططة</string>
+    <string name="privacy_future_body">من المخطط إضافة الفوترة والإشعارات الفورية ومزود VPN. سيتطلب كل منها تحديث الإفصاح، وستتبع التحليلات والعروض الترويجية متطلبات الموافقة.</string>
+    <string name="privacy_never_title">ما يجب ألا يجمعه NovaVPN أبدًا</string>
+    <string name="privacy_never_body">سجل التصفح أو استعلامات DNS أو وجهات حركة المرور ليست تحليلات للمنتج ويجب ألا تُجمع. يجب تقييد البيانات التشغيلية والإفصاح عنها والاحتفاظ بها لمدد محددة.</string>
+    <string name="privacy_retention_title">الاحتفاظ بالبيانات</string>
+    <string name="privacy_retention_body">لا يتم الاحتفاظ بأي بيانات خدمة في هذا الإصدار. فترات الاحتفاظ بالسجلات التشغيلية والتشخيصية وبيانات الدعم في المستقبل لم تُحدد بعد.</string>
+
+    <string name="about_provider_label">مزود VPN</string>
+    <string name="about_backend_label">الخادم الخلفي</string>
+    <string name="about_billing_label">الفوترة</string>
+    <string name="about_not_configured">غير مهيأ</string>
+    <string name="about_backend_firebase">Firebase (novavpn-15922)</string>
+    <string name="about_distribution_label">التوزيع</string>
+    <string name="about_description">يُبنى NovaVPN على مراحل موثقة. هذا الإصدار أساس تقني: يعرض الواجهة والبنية دون الادعاء بخدمة VPN عاملة.</string>
+    <string name="about_built_with">مبني باستخدام Kotlin وJetpack Compose وMaterial 3 وHilt.</string>
+    <string name="status_not_available">غير متاح</string>
+    <string name="home_headline_not_configured">VPN غير متاح</string>
+    <string name="home_supporting_not_configured">لم يتم توصيل أي مزود VPN بعد.</string>
+    <string name="home_no_location_available">لا يوجد موقع متاح</string>
+    <string name="home_provider_status_title">حالة المزود</string>
+    <string name="home_provider_status_configured">مزود VPN متصل.</string>
+    <string name="home_provider_status_not_configured">لم يتم دمج مزود VPN. لا يمكن إنشاء اتصال بعد.</string>
+    <string name="locations_provider_missing_title">لا يوجد مزود VPN</string>
+    <string name="locations_provider_missing_message">ستظهر المواقع بعد دمج مزود VPN.</string>
+    <string name="premium_billing_title">الفوترة غير مهيأة</string>
+    <string name="premium_billing_message">المشتريات معطّلة حتى يتم إعداد Google Play Billing والتحقق من الخادم الخلفي.</string>
+    <string name="profile_device_backend_status">يتطلب الخادم الخلفي</string>
+    <string name="about_distribution_development">إصدار تطويري</string>
+    <string name="error_vpn_provider_not_configured">لم يتم إعداد مزود VPN بعد.</string>
+</resources>
+

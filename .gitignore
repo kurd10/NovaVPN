@@ -1,0 +1,17 @@
+# Built by Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.hprof
+
+# Local reference clones of upstream WireGuard repositories (not part of this repo)
+wireguard assets/wireguard-android/
+wireguard assets/wireguard-apple/
+wireguard assets/wireguard-tools/

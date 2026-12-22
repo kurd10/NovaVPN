@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NovaVPN</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_create_account">Create account</string>
+    <string name="value_unavailable">Unavailable</string>
+
+    <!-- Generic states -->
+    <string name="state_loading">Loading…</string>
+    <string name="state_error_title">Something went wrong</string>
+    <string name="offline_title">You’re offline</string>
+    <string name="offline_message">Check your internet connection. Some content may be unavailable.</string>
+
+    <!-- Demo labelling -->
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_locations">Locations</string>
+    <string name="nav_premium">Premium</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Errors -->
+    <string name="error_network">Network error. Check your connection and try again.</string>
+    <string name="error_offline">You appear to be offline.</string>
+    <string name="error_auth_invalid_credentials">The email or password is not valid.</string>
+    <string name="error_auth_email_not_verified">Verify your email address before signing in.</string>
+    <string name="error_auth_email_in_use">An account with this email already exists.</string>
+    <string name="error_auth_weak_password">Use a password with at least 8 characters.</string>
+    <string name="error_auth_not_signed_in">You are not signed in.</string>
+    <string name="error_auth_google_failed">Google sign-in did not complete. Try again or use email.</string>
+    <string name="error_vpn_permission_denied">Android VPN permission was denied. A VPN cannot run without it.</string>
+    <string name="error_vpn_server_unavailable">This location is not available right now. Try another location.</string>
+    <string name="error_vpn_session_expired">The VPN session expired. Connect again.</string>
+    <string name="error_vpn_engine_failure">The VPN engine reported a failure.</string>
+    <string name="error_billing_unavailable">Purchases are not available in this build.</string>
+    <string name="error_backend_unavailable">This feature needs the NovaVPN backend, which is not connected yet.</string>
+    <string name="error_unknown">An unexpected error occurred.</string>
+
+    <!-- Status -->
+    <string name="status_disconnected">Not connected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_demo_session">Demo session</string>
+    <string name="status_disconnecting">Disconnecting</string>
+    <string name="status_error">Error</string>
+
+    <!-- Tiers -->
+    <string name="tier_free">Free</string>
+    <string name="tier_premium">Premium</string>
+
+    <!-- Home -->
+    <string name="home_headline_disconnected">Not connected</string>
+    <string name="home_supporting_disconnected">Choose a location and start a session.</string>
+    <string name="home_action_connect">Connect</string>
+    <string name="home_headline_connecting">Connecting…</string>
+    <string name="home_supporting_connecting">Establishing a session with the selected location.</string>
+    <string name="home_headline_demo_active">Demo session active</string>
+    <string name="home_supporting_demo_active">This is a simulated session. No VPN traffic is protected.</string>
+    <string name="home_headline_connected">Connected</string>
+    <string name="home_supporting_connected">A VPN session is active.</string>
+    <string name="home_action_disconnect">Disconnect</string>
+    <string name="home_headline_disconnecting">Disconnecting…</string>
+    <string name="home_supporting_disconnecting">Closing the session safely.</string>
+    <string name="home_headline_error">Connection failed</string>
+    <string name="home_action_try_again">Try again</string>
+    <string name="home_error_title">Connection error</string>
+    <string name="home_location_label">Location</string>
+    <string name="home_automatic_location">Automatic (recommended)</string>
+    <string name="home_change_location">Change</string>
+    <string name="home_session_details">Session details</string>
+    <string name="home_duration">Duration</string>
+    <string name="home_download">Download</string>
+    <string name="home_upload">Upload</string>
+    <string name="home_latency">Latency</string>
+    <string name="home_server_load">Server load</string>
+    <string name="home_stats_unavailable">Traffic statistics are unavailable because the VPN engine does not provide them. Values are never estimated.</string>
+
+    <!-- Locations -->
+    <string name="locations_title">Locations</string>
+    <string name="locations_search_label">Search country or city</string>
+    <string name="locations_search_clear">Clear search</string>
+    <string name="locations_auto_select">Choose recommended location</string>
+    <string name="locations_available">Available</string>
+    <string name="locations_unavailable">Unavailable</string>
+    <string name="locations_plan_required">Plan required</string>
+    <string name="locations_selected">Selected</string>
+    <string name="locations_empty_title">No locations</string>
+    <string name="locations_empty_message">The server catalog is empty right now.</string>
+    <string name="locations_no_matches_title">No matches</string>
+    <string name="locations_no_matches_message">Try a different country or city.</string>
+
+    <!-- Premium -->
+    <string name="premium_title">Premium</string>
+    <string name="premium_current_plan">Current plan</string>
+    <string name="premium_current_badge">Current</string>
+    <string name="premium_plans_title">Plans</string>
+    <string name="premium_price_pending">Pricing to be confirmed</string>
+    <string name="premium_benefits_pending">Plan benefits will be announced.</string>
+    <string name="premium_free_benefit">No ads on the free plan.</string>
+    <string name="premium_free_description">The free plan is the default in this build.</string>
+    <string name="premium_choose_plan">Choose plan</string>
+    <string name="premium_purchase_unavailable">Purchases unavailable</string>
+    <string name="premium_restore">Restore purchases</string>
+    <string name="premium_purchase_error_title">Purchase not completed</string>
+    <string name="premium_billing_info_title">Billing status</string>
+    <string name="premium_billing_info_message">Google Play Billing and website payments require product IDs, backend verification and a policy review. None of that is configured in this build.</string>
+    <string name="plan_free">Free</string>
+    <string name="plan_weekly">Weekly</string>
+    <string name="plan_monthly">Monthly</string>
+    <string name="plan_yearly">Yearly</string>
+    <string name="plan_period_week">Billed weekly</string>
+    <string name="plan_period_month">Billed monthly</string>
+    <string name="plan_period_year">Billed yearly</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_signed_out_title">Not signed in</string>
+    <string name="profile_signed_out_message">Sign in to manage your account, devices and subscription.</string>
+    <string name="profile_email_verified">Email verified</string>
+    <string name="profile_email_unverified">Email not verified</string>
+    <string name="profile_resend_verification">Resend verification email</string>
+    <string name="profile_verification_sent">Verification email sent.</string>
+    <string name="profile_verification_refresh_note">Verification status refreshes after signing in again.</string>
+    <string name="profile_active_device">Active device</string>
+    <string name="profile_manage_devices">Manage devices</string>
+    <string name="profile_support">Support</string>
+    <string name="profile_privacy">Privacy</string>
+
+    <!-- Authentication -->
+    <string name="auth_sign_in_title">Sign in</string>
+    <string name="auth_register_title">Create account</string>
+    <string name="auth_secure_title">Secure sign-in</string>
+    <string name="auth_secure_message">Accounts are handled by Firebase Authentication. Registering sends a verification email; verify it to secure your account.</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_password_hint">At least 8 characters</string>
+    <string name="auth_display_name_label">Display name</string>
+    <string name="auth_error_title">Sign-in failed</string>
+    <string name="auth_switch_to_register">Create an account instead</string>
+    <string name="auth_switch_to_sign_in">I already have an account</string>
+    <string name="auth_google_sign_in">Continue with Google</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_subtitle">Interface language</string>
+    <string name="settings_connection">Connection</string>
+    <string name="settings_auto_reconnect">Auto-reconnect</string>
+    <string name="settings_auto_reconnect_subtitle">Reconnect after an unexpected drop. Off by default.</string>
+    <string name="settings_split_tunneling">Split tunneling</string>
+    <string name="settings_split_tunneling_subtitle">Choose apps to include or exclude</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_subtitle">Manage notification categories</string>
+    <string name="settings_protection">Protection</string>
+    <string name="settings_protection_title">Android protection options</string>
+    <string name="settings_protection_message">NovaVPN does not block traffic after a disconnect and has no system-level kill switch. For always-on protection, use Android’s Always-on VPN and “Block connections without VPN” settings where your device supports them.</string>
+    <string name="settings_open_vpn_settings">Open Android VPN settings</string>
+    <string name="settings_more">More</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_about">About</string>
+    <string name="settings_security_note_title">Development build</string>
+    <string name="settings_security_note_message">No VPN tunnel is created in this build. Do not rely on it for privacy or security.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_delivery_title">Push delivery is not configured</string>
+    <string name="notifications_delivery_message">Preferences are saved on this device. Firebase Cloud Messaging is required to deliver notifications.</string>
+    <string name="notifications_subscription">Subscription updates</string>
+    <string name="notifications_subscription_subtitle">Renewal, expiry and billing status</string>
+    <string name="notifications_announcements">Service announcements</string>
+    <string name="notifications_announcements_subtitle">Product and service news</string>
+    <string name="notifications_maintenance">Maintenance and outages</string>
+    <string name="notifications_maintenance_subtitle">Planned maintenance and incident updates</string>
+    <string name="notifications_promotions">Promotions</string>
+    <string name="notifications_promotions_subtitle">Marketing messages. Off by default and only with consent.</string>
+
+    <!-- Language -->
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">Arabic</string>
+    <string name="language_kurdish_sorani">Kurdish (Sorani)</string>
+    <string name="language_draft_badge">Draft</string>
+    <string name="language_pending_title">Language list pending</string>
+    <string name="language_pending_message">The final launch languages are not confirmed. Arabic and Kurdish translations are drafts that require fluent human review.</string>
+
+    <!-- Split tunneling -->
+    <string name="split_demo_title">Saved only</string>
+    <string name="split_demo_message">Your selection is saved on this device. It is not applied to a VPN connection because no VPN engine is integrated.</string>
+    <string name="split_mode_off">Off</string>
+    <string name="split_mode_off_description">All apps use the VPN session.</string>
+    <string name="split_mode_include">Include selected apps</string>
+    <string name="split_mode_include_description">Only selected apps use the VPN. Selected: %1$d</string>
+    <string name="split_mode_exclude">Exclude selected apps</string>
+    <string name="split_mode_exclude_description">Selected apps bypass the VPN. Selected: %1$d</string>
+    <string name="split_search_label">Search apps</string>
+    <string name="split_select_mode_title">Choose a mode</string>
+    <string name="split_select_mode_message">Select an include or exclude mode to pick apps. Switching modes clears the other mode’s selection.</string>
+    <string name="split_no_apps_title">No apps found</string>
+    <string name="split_no_apps_message">Launchable apps could not be listed on this device.</string>
+    <string name="split_no_matches_title">No matching apps</string>
+    <string name="split_no_matches_message">Try a different search.</string>
+
+    <!-- Devices -->
+    <string name="devices_title">Devices</string>
+    <string name="devices_policy_title">One active device</string>
+    <string name="devices_policy_message">NovaVPN allows one active device per account. In production this is enforced by the backend, not by the app.</string>
+    <string name="devices_this_device">This device</string>
+    <string name="devices_transfer_action">Transfer session to this device</string>
+    <string name="devices_transfer_unavailable">Transfer is disabled until the backend service is connected.</string>
+
+    <!-- Support -->
+    <string name="support_title">Support</string>
+    <string name="support_channels_pending_title">Support channels pending</string>
+    <string name="support_channels_pending_message">Official email and WhatsApp support details are not configured yet. They will appear here once established.</string>
+    <string name="support_service_status">Service status</string>
+    <string name="support_status_unavailable">Live status is not available in this build.</string>
+    <string name="support_troubleshooting_title">Troubleshooting</string>
+    <string name="support_contact_title">Contact</string>
+    <string name="support_contact_unavailable">No support channel is configured in this build. Do not send account details anywhere until an official channel is published.</string>
+    <string name="support_faq_connect_q">Why is the VPN unavailable?</string>
+    <string name="support_faq_connect_a">No VPN provider is integrated yet. Locations and connections become available after a provider and its OpenVPN engine are approved.</string>
+    <string name="support_faq_protection_q">Does NovaVPN block traffic if the connection drops?</string>
+    <string name="support_faq_protection_a">No. There is no system-level kill switch. You can use Android’s Always-on VPN and lockdown settings for system-level blocking, if your device supports them.</string>
+    <string name="support_faq_stats_q">Why are speed and data statistics unavailable?</string>
+    <string name="support_faq_stats_a">Statistics are only shown when the VPN engine supplies them. No engine is connected, so values are marked unavailable instead of estimated.</string>
+    <string name="support_faq_account_q">Can I use my account on another device?</string>
+    <string name="support_faq_account_a">The product policy is one active device at a time with explicit transfer. Backend enforcement and transfer are not implemented in this build.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_draft_title">Draft summary</string>
+    <string name="privacy_draft_message">This is an in-app summary, not the final legal privacy policy. The policy requires legal review before launch.</string>
+    <string name="privacy_collect_title">What this build collects</string>
+    <string name="privacy_collect_body">Account email, display name and a Firebase user ID are processed by Firebase Authentication, and a public profile is stored in Cloud Firestore. App preferences stay on your device. No analytics, crash reporting or advertising is configured.</string>
+    <string name="privacy_vpn_title">VPN traffic</string>
+    <string name="privacy_vpn_body">No VPN provider is connected, so no VPN tunnel is opened and no network traffic passes through NovaVPN. There is no real VPN server and no traffic logging in this build.</string>
+    <string name="privacy_future_title">Planned integrations</string>
+    <string name="privacy_future_body">Billing, push notifications and a VPN provider are planned. Each will require an updated disclosure, and analytics or promotions will follow consent requirements.</string>
+    <string name="privacy_never_title">What NovaVPN should never collect</string>
+    <string name="privacy_never_body">Browsing history, DNS queries or traffic destinations are not product analytics and must not be collected. Operational data must be limited, disclosed and retained for defined periods.</string>
+    <string name="privacy_retention_title">Retention</string>
+    <string name="privacy_retention_body">No service data is retained in this build. Retention periods for future operational records, diagnostics and support data are still to be decided.</string>
+
+    <!-- About -->
+    <string name="about_provider_label">VPN provider</string>
+    <string name="about_backend_label">Backend</string>
+    <string name="about_billing_label">Billing</string>
+    <string name="about_not_configured">Not configured</string>
+    <string name="about_backend_firebase">Firebase (novavpn-15922)</string>
+    <string name="about_distribution_label">Distribution</string>
+    <string name="about_description">NovaVPN is being built in verified stages. This build is a technical foundation: it demonstrates the interface and architecture without claiming a working VPN service.</string>
+    <string name="about_built_with">Built with Kotlin, Jetpack Compose, Material 3 and Hilt.</string>
+    <!-- Not-configured states (no VPN provider / billing yet) -->
+    <string name="status_not_available">Not available</string>
+    <string name="home_headline_not_configured">VPN not available</string>
+    <string name="home_supporting_not_configured">No VPN provider is connected yet.</string>
+    <string name="home_no_location_available">No location available</string>
+    <string name="home_provider_status_title">Provider status</string>
+    <string name="home_provider_status_configured">A VPN provider is connected.</string>
+    <string name="home_provider_status_not_configured">No VPN provider is integrated. A connection cannot be created yet.</string>
+    <string name="locations_provider_missing_title">No VPN provider</string>
+    <string name="locations_provider_missing_message">Locations will appear after a VPN provider is integrated.</string>
+    <string name="premium_billing_title">Billing not configured</string>
+    <string name="premium_billing_message">Purchases are disabled until Google Play Billing and backend verification are set up.</string>
+    <string name="profile_device_backend_status">Backend required</string>
+    <string name="about_distribution_development">Development build</string>
+    <string name="error_vpn_provider_not_configured">No VPN provider is configured yet.</string>
+</resources>
+

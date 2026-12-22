@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nova_background">#F8FAFD</color>
+    <color name="nova_background_dark">#0F141A</color>
+    <color name="ic_launcher_background">#0D4A8F</color>
+</resources>

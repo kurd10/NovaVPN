@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield centered inside the adaptive-icon safe zone. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L72,37 L72,53 C72,63 64.5,71.5 54,76 C43.5,71.5 36,63 36,53 L36,37 Z" />
+    <path
+        android:fillColor="#0D4A8F"
+        android:pathData="M54,36 L66,40.5 L66,53 C66,59.8 61.2,65.8 54,69.2 C46.8,65.8 42,59.8 42,53 L42,40.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49.5,52.5 L53,56 L59.5,48.5 L62,51 L53,61 L47,55 Z" />
+</vector>
